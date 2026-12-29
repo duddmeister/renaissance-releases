@@ -1,0 +1,11 @@
+{
+  "versionCode": 50,
+  "versionName": "1.0.50",
+  "apk": "Renaissance-1.0.50.apk",
+  "sha256": "eca9ca2cecf5e1dfdf856316250b3a0c89ddc3c81bc11cd91e0daf7946184475",
+  "size": 5341431,
+  "notes": [
+    "Full screen for a tab: hide the toolbar, swipe down from the top to bring it back",
+    "The toolbar fills the screen on tablets and unfolded foldables"
+  ]
+}
